@@ -20,11 +20,11 @@
 
 5.Создаем приложение в [parse.com](https://www.parse.com/apps)
 
-![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step1.jpg)
+![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step1.png)
 
 6. Получаем ключи
 
-![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step2.jpg)
+![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step2.png)
 
 6.Создаем файл сonfig.json и добавляем ключи
 
