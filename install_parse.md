@@ -26,23 +26,28 @@
 
 ![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step2.jpg)
 
-6.Создаем файл courses/util/Config.js и добавляем ключи
+6.Создаем файл сonfig.json и добавляем ключи
 
 ```
-jQuery.sap.declare("app.courses.util.Config");
-
-app.courses.util.Config = {
-    serviceHeaders: {
-        "X-Parse-Application-Id": "Сюда_вводим_ключ",
-        "X-Parse-REST-API-Key": "Сюда_вводим_ключ"
+{
+    "parse": {
+        "application_id": "Сюда_вводим_ключ",
+        "rest_api_key": "Сюда_вводим_ключ"
     }
-};
+}
 ```
 
-6.Установить NodeJs (нажать INSTALL) будет загружен msi файл
+6.Устанавливаем NodeJs (нажать INSTALL) будет загружен msi фай, который нужно запустить
 
-7.Запускаем в командной строке сервер (из корневой директории проекта)
+7.Запускаем в командной строке установку пакетов (из корневой директории проекта)
+
+```
+npm install
+```
+
+7.Запускаем в командной строке сервер
 ```
 node app.js
 ```
+
 8.Запускаем [приложение в браузере](http://localhost:3000)
