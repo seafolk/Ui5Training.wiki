@@ -26,15 +26,15 @@
 
 ![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step2.png)
 
-6.Создаем файл сonfig.json и добавляем ключи
+6.Создаем файл сonfig.json на основе config.tpl и заменяем ключи в секции parse
 
 ```
-{
+...
     "parse": {
         "application_id": "Сюда_вводим_ключ",
         "rest_api_key": "Сюда_вводим_ключ"
     }
-}
+...
 ```
 
 6.Устанавливаем NodeJs (нажать INSTALL) будет загружен msi фай, который нужно запустить
