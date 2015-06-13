@@ -14,7 +14,7 @@
 
 ![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/load_openui5.jpg)
 
-4.Распаковываем архив в папку /www/sdk
+4.Распаковываем архив в папку /www/sdk/openui5-runtime-1.28.5, далее нужно используем это название для указания пути в config.json
 
 ![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/unzip_openui5.jpg)
 
@@ -26,10 +26,11 @@
 
 ![1](https://raw.githubusercontent.com/seafolk/Ui5Training/master/docs/dev_install/parse_step2.png)
 
-7.Создаем файл сonfig.json на основе config.tpl и заменяем ключи в секции parse
+7.Создаем файл сonfig.json на основе config.tpl и заменяем ключи в секции parse, а так же указываем путь до библиотеки openui5 (относительно корневой директории)
 
 ```
 ...
+    "resources_path": "/../sdk/openui5-runtime-1.28.5/resources",
     "parse": {
         "application_id": "Сюда_вводим_ключ",
         "rest_api_key": "Сюда_вводим_ключ"
